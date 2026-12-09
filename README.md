@@ -21,7 +21,6 @@ Currently diving deep into the world of IT, learning **Python**, and open to int
 ---
 
 ### 📫 How to reach me
-* **Email:** rz69458@mail.ru
 * **VK:** [vk.com/eg_koles](https://vk.com/eg_koles)
 
 ---
